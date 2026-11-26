@@ -947,6 +947,17 @@
         @media (max-width: 520px) {
             h1.hero-title { font-size: 2.6rem; }
         }
+
+        /* ===========================
+           SNOW WAY, SANTA!
+        =========================== */
+        .snow-grid { display:grid; grid-template-columns: 5fr 6fr; gap:4rem; align-items:center; }
+        .snow-grid .cover-frame { aspect-ratio:1; max-width:430px; margin:0 auto; }
+        .snow-grid .section-title { margin-bottom:0.6rem; }
+        @media (max-width: 900px) {
+            .snow-grid { grid-template-columns:1fr; gap:2.5rem; }
+            .snow-grid .cover-frame { max-width:300px; }
+        }
     </style>
 </head>
 <body>
@@ -1040,6 +1051,32 @@
             </div>
         </div>
 
+    </div>
+</section>
+
+
+<!-- ==============================
+     SNOW WAY, SANTA! — Christmas picture book
+============================== -->
+<section id="snow-way" style="background: linear-gradient(to bottom, #101c38, var(--bg-deep)); border-top: 1px solid rgba(201,168,76,0.12);">
+    <div class="section-inner">
+        <div class="section-label">New for Christmas</div>
+        <div class="snow-grid">
+            <div class="hero-cover reveal">
+                <div class="cover-frame">
+                    <img src="snow-way-santa-cover.jpg" alt="Snow Way, Santa! by Atlas Valley, book cover">
+                </div>
+            </div>
+            <div class="reveal">
+                <h2 class="section-title">Snow Way, Santa!</h2>
+                <p class="series-book-author">by Atlas Valley</p>
+                <p class="series-book-genre">Christmas Picture Book &middot; Ages 3 to 6</p>
+                <p style="font-size:1.05rem; line-height:1.9; color:var(--text); margin:1.25rem 0 0.9rem;">It&rsquo;s Christmas Eve, and Santa is running late. One gift is left, and Piper, a very small penguin in a very red scarf, has a very big idea: she will help.</p>
+                <p style="font-size:0.95rem; line-height:1.8; color:var(--parchment-dim); font-style:italic; margin-bottom:1.5rem;">A cozy read-aloud with light rhyme and a refrain little ones will shout along with.</p>
+                <div class="available-now" style="margin-bottom:1.5rem;"><div class="pulse-dot"></div><span>Available Now in Paperback</span></div>
+                <a href="https://link.amazon/B0e9IavOF" target="_blank" rel="noopener" class="btn-primary">Order Now on Amazon</a>
+            </div>
+        </div>
     </div>
 </section>
 
