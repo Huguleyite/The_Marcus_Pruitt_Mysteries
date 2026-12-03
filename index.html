@@ -25,6 +25,8 @@
     ║  ★ XENOBOTANICA (Helios Valley) — AMAZON LINK ★  https://amzn.to/4whSG51 ║
     ║    Demoted to compact card; ribbon now promotes its $9.99   ║
     ║    price (Aug 7, 2026)                                       ║
+    ║  ★ SILVER BANDS (Helios Valley) — AMAZON LINK ★  https://link.amazon/B0164EmlS ║
+    ║    Christmas hero w/ Snow Way, Santa!; top ribbon (Dec 3, 2026) ║
     ║  ★ YOU'RE ON MUTE — AMAZON LINK ★  https://amzn.to/44hLlH3   ║
     ║    Compact card, unchanged                                   ║
     ║  ★ RAMSGATE AMAZON LINK ★  https://amzn.to/4a45iEJ          ║
@@ -958,18 +960,60 @@
             .snow-grid { grid-template-columns:1fr; gap:2.5rem; }
             .snow-grid .cover-frame { max-width:300px; }
         }
+
+        /* ===========================
+           CHRISTMAS HERO + LADDER FEATURE (Dec 2026)
+        =========================== */
+        #xmas-scene {
+            position:relative; overflow:clip; padding-bottom:7rem;
+            background:
+                radial-gradient(ellipse at 50% 0%, rgba(120,150,210,0.22) 0%, transparent 38%),
+                radial-gradient(ellipse at 15% 55%, rgba(179,38,46,0.10) 0%, transparent 35%),
+                linear-gradient(to bottom, #08122b 0%, #0e1d3f 45%, #13264d 100%);
+        }
+        #hero.xmas { display:block; min-height:100vh; padding:135px 3rem 3.5rem; background:none; overflow:visible; }
+        #hero.xmas::before { background: radial-gradient(ellipse at 50% 30%, rgba(232,201,106,0.08) 0%, transparent 55%); }
+        #xmas-scene > #ss-player { position:relative; z-index:3; background:transparent !important; margin:0 auto; padding-bottom:1rem; }
+        #snow { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; z-index:2; }
+        .silver-band { position:absolute; left:0; right:0; top:50%; width:100%; height:24%; z-index:0; pointer-events:none; filter: drop-shadow(0 0 10px rgba(200,220,245,0.55)); }
+        .snow-ground { position:absolute; left:0; right:0; bottom:0; width:100%; height:110px; z-index:1; pointer-events:none; }
+        .xmas-inner { position:relative; z-index:3; max-width:1200px; margin:0 auto; }
+        .xmas-head { text-align:center; margin-bottom:2.25rem; }
+        .xmas-head .hero-series { justify-content:center; color:#cfdcef; }
+        .xmas-head .hero-series::before, .xmas-head .hero-series::after { background:#cfdcef; }
+        .xmas-head h1.hero-title { background:linear-gradient(180deg,#ffffff 0%,#c9d6e8 100%); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; text-shadow:none; filter: drop-shadow(0 0 24px rgba(200,220,255,0.28)); }
+        .xmas-head .hero-subtitle { font-size:1.15rem; }
+        .xmas-books { display:grid; grid-template-columns:1fr 1fr; gap:3rem; align-items:start; }
+        .xmas-card { display:flex; flex-direction:column; align-items:center; text-align:center; padding:2.25rem 1.75rem 2.25rem; background:rgba(8,16,38,0.55); border:1px solid rgba(207,220,239,0.22); backdrop-filter:blur(3px); box-shadow:0 20px 60px rgba(0,0,0,0.35); }
+        .xmas-cover { display:block; height:330px; margin-bottom:1.5rem; box-shadow:0 22px 56px rgba(0,0,0,0.7), 0 0 44px rgba(190,210,240,0.22); transition:transform .35s ease; }
+        .xmas-cover:hover { transform:translateY(-4px) rotate(-0.6deg); }
+        .xmas-cover img { display:block; height:100%; width:auto; }
+        .xmas-title { font-family:'Playfair Display',serif; font-weight:900; font-size:clamp(1.9rem,3vw,2.6rem); color:var(--parchment); line-height:1.05; margin-bottom:0.5rem; }
+        .xmas-blurb { font-size:1rem; line-height:1.8; color:var(--text); margin:1.1rem 0 1.25rem; max-width:470px; }
+        .xmas-text .available-now { justify-content:center; margin-bottom:1.35rem; }
+        .xmas-text .series-book-author, .xmas-text .series-book-genre { text-align:center; }
+        .ladder-grid { display:grid; grid-template-columns:5fr 6fr; gap:4rem; align-items:center; }
+        .ladder-grid .cover-frame { max-width:340px; margin:0 auto; }
+        @media (max-width: 900px) {
+            #hero.xmas { padding:130px 1.25rem 2.5rem; }
+            .xmas-books { grid-template-columns:1fr; gap:2rem; }
+            .xmas-cover { height:300px; }
+            .ladder-grid { grid-template-columns:1fr; gap:2.5rem; }
+            .ladder-grid .cover-frame { max-width:260px; }
+        }
+                #the-ladder-feature { overflow:clip; }
+        @media (max-width: 900px) { #xmas-scene > #ss-player { margin:0 1rem; } }
+        @media (prefers-reduced-motion: reduce) { .xmas-cover { transition:none; } }
     </style>
 </head>
 <body>
 
 <!-- ==============================
-     PRE-ORDER RIBBON — CODE RED HERRING
+     LAUNCH RIBBON — SILVER BANDS (Dec 2026)
 ============================== -->
 <div id="launch-ribbon" style="position:fixed; top:0; left:0; right:0; height:40px; z-index:110; display:flex; align-items:center; justify-content:center; gap:0.75rem; flex-wrap:wrap; background:var(--gold); color:var(--bg-deep); font-family:'Cinzel',serif; font-size:0.68rem; letter-spacing:0.08em; padding:0 1rem; text-align:center;">
-    <span id="ladderRibbonText">The Ladder releases Friday, November 13</span>
-    <a href="the-ladder/" style="color:var(--bg-deep); text-decoration:underline; font-weight:700;">See the book &rarr;</a>
-    <span style="opacity:0.5;">&middot;</span>
-    <a href="https://link.amazon/B0dfBrgHz" target="_blank" rel="noopener" style="color:var(--bg-deep); text-decoration:underline; font-weight:700;"><span class="ebook-label">Pre-order the eBook</span> &rarr;</a>
+    <span>New for Christmas: Silver Bands is out now</span>
+    <a href="https://link.amazon/B0164EmlS" target="_blank" rel="noopener" style="color:var(--bg-deep); text-decoration:underline; font-weight:700;">Get it on Amazon &rarr;</a>
 </div>
 
 <!-- ==============================
@@ -1010,71 +1054,102 @@
 
 
 <!-- ==============================
-     HERO — THE LADDER (Atlas Valley)
+     HERO — CHRISTMAS (Snow Way, Santa! + Silver Bands)
 ============================== -->
-<section id="hero">
-    <span class="coord" style="top:78px; left:22px;">● NEW RELEASE</span>
-    <span class="coord" style="bottom:36px; right:22px;">VEL ANOR</span>
-
-    <div class="hero-inner">
-
-        <!-- Left: text -->
-        <div>
-            <div class="hero-series">Atlas Valley &middot; New Release</div>
-            <h1 class="hero-title">The Ladder</h1>
-            <p class="hero-subtitle">Some doors are built to be opened. This one is bolted to a wall</p>
-            <p class="hero-author">by Atlas Valley</p>
-            <p class="hero-genre">Literary Science Fiction</p>
-
-            <p class="hero-synopsis">
-                An iron ladder appears on a backyard retaining wall and leads nowhere. Eight-year-old Velara climbs it anyway, and her fathers follow her into a world of crystal towers, singing cliffs, and two moons.
-            </p>
-
-            <div class="available-now" style="margin-bottom: 1.75rem;">
-                <div class="pulse-dot"></div>
-                <span id="ladderHeroLine">Releases Friday, November 13</span>
-            </div>
-
-            <div style="display:flex; gap:1rem; flex-wrap:wrap; align-items:center;">
-                <a href="the-ladder/" class="btn-primary">Explore The Ladder</a>
-                <a href="https://link.amazon/B0dfBrgHz" target="_blank" rel="noopener" class="btn-secondary"><span class="ebook-label">Pre-order the eBook</span></a>
-            </div>
+<div id="xmas-scene">
+    <canvas id="snow" aria-hidden="true"></canvas>
+    <svg class="silver-band" viewBox="0 0 1600 700" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+            <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#9fb2c9" stop-opacity="0"/>
+                <stop offset="0.25" stop-color="#e9f0f8" stop-opacity="0.9"/>
+                <stop offset="0.55" stop-color="#b9c8da" stop-opacity="0.7"/>
+                <stop offset="0.85" stop-color="#f4f8fc" stop-opacity="0.9"/>
+                <stop offset="1" stop-color="#9fb2c9" stop-opacity="0"/>
+            </linearGradient>
+        </defs>
+        <path d="M-20 520 C 260 380, 420 640, 760 470 S 1260 300, 1640 430" fill="none" stroke="url(#sbg)" stroke-width="7" stroke-linecap="round"/>
+        <path d="M-20 548 C 270 412, 430 668, 770 500 S 1270 334, 1640 462" fill="none" stroke="url(#sbg)" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+    </svg>
+<section id="hero" class="xmas">
+    <div class="xmas-inner">
+        <div class="xmas-head">
+            <div class="hero-series">Atlas Valley &middot; Helios Valley &middot; New for Christmas</div>
+            <h1 class="hero-title">Two New Books<br>for Christmas</h1>
+            <p class="hero-subtitle">One to read aloud. One to color by the fire.</p>
         </div>
 
-        <!-- Right: cover -->
-        <div class="hero-cover">
-            <div class="cover-glow"></div>
-            <div class="cover-frame">
-                <img src="the-ladder/assets/the-ladder-cover.jpg"
-                     alt="The Ladder by Atlas Valley, book cover"
-                     onerror="this.style.display='none';">
-            </div>
-        </div>
+        <div class="xmas-books">
 
+            <!-- Silver Bands -->
+            <article class="xmas-card">
+                <a class="xmas-cover sb" href="https://link.amazon/B0164EmlS" target="_blank" rel="noopener" aria-label="Silver Bands: A Christmas Coloring Book on Amazon">
+                    <img src="silver-bands-cover.jpg" alt="Silver Bands: A Christmas Coloring Book by Helios Valley, book cover">
+                </a>
+                <div class="xmas-text">
+                    <h2 class="xmas-title">Silver Bands</h2>
+                    <p class="series-book-author">by Helios Valley</p>
+                    <p class="series-book-genre">A Christmas Coloring Book &middot; 41 Scenes</p>
+                    <p class="xmas-blurb">Santa delivers to the most unexpected places on Earth, from a fire lookout tower to a space station, and a ribbon of silver light follows him to every door.</p>
+                    <div class="available-now"><div class="pulse-dot"></div><span>Available Now in Paperback</span></div>
+                    <a href="https://link.amazon/B0164EmlS" target="_blank" rel="noopener" class="btn-primary">Order Now on Amazon</a>
+                </div>
+            </article>
+
+            <!-- Snow Way, Santa! -->
+            <article class="xmas-card">
+                <a class="xmas-cover sw" href="https://link.amazon/B0e9IavOF" target="_blank" rel="noopener" aria-label="Snow Way, Santa! on Amazon">
+                    <img src="snow-way-santa-cover.jpg" alt="Snow Way, Santa! by Atlas Valley, book cover">
+                </a>
+                <div class="xmas-text">
+                    <h2 class="xmas-title">Snow Way, Santa!</h2>
+                    <p class="series-book-author">by Atlas Valley</p>
+                    <p class="series-book-genre">Christmas Picture Book &middot; Ages 3 to 6</p>
+                    <p class="xmas-blurb">It&rsquo;s Christmas Eve, and Santa is running late. One gift is left, and Piper, a very small penguin in a very red scarf, has a very big idea: she will help.</p>
+                    <div class="available-now"><div class="pulse-dot"></div><span>Available Now in Paperback</span></div>
+                    <a href="https://link.amazon/B0e9IavOF" target="_blank" rel="noopener" class="btn-primary">Order Now on Amazon</a>
+                </div>
+            </article>
+
+        </div>
     </div>
+
+
 </section>
+<svg class="snow-ground" viewBox="0 0 1600 140" preserveAspectRatio="none" aria-hidden="true">
+        <defs><linearGradient id="sgd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8eff8"/><stop offset="1" stop-color="#9fb4cf"/></linearGradient></defs>
+        <path d="M0 70 C 160 20, 300 90, 470 50 S 800 10, 980 56 S 1340 96, 1600 40 L1600 140 L0 140 Z" fill="url(#sgd)" opacity="0.28"/>
+        <path d="M0 100 C 200 62, 380 116, 600 86 S 1000 52, 1220 92 S 1480 100, 1600 78 L1600 140 L0 140 Z" fill="url(#sgd)" opacity="0.55"/>
+    </svg>
+</div><!-- /xmas-scene: Merry & Minor player is inserted before the hills by siriusstyle-player.js -->
 
 
 <!-- ==============================
-     SNOW WAY, SANTA! — Christmas picture book
+     THE LADDER — Atlas Valley (moved down from hero)
 ============================== -->
-<section id="snow-way" style="background: linear-gradient(to bottom, #101c38, var(--bg-deep)); border-top: 1px solid rgba(201,168,76,0.12);">
+<section id="the-ladder-feature" style="background: linear-gradient(to bottom, var(--bg-deep), var(--bg-mid)); border-top: 1px solid rgba(201,168,76,0.12);">
+    <span class="coord" style="top:20px; left:22px;">● NEW RELEASE</span>
+    <span class="coord" style="bottom:36px; right:22px;">VEL ANOR</span>
     <div class="section-inner">
-        <div class="section-label">New for Christmas</div>
-        <div class="snow-grid">
+        <div class="section-label">Atlas Valley &middot; New Release</div>
+        <div class="ladder-grid">
             <div class="hero-cover reveal">
+                <div class="cover-glow"></div>
                 <div class="cover-frame">
-                    <img src="snow-way-santa-cover.jpg" alt="Snow Way, Santa! by Atlas Valley, book cover">
+                    <img src="the-ladder/assets/the-ladder-cover.jpg" alt="The Ladder by Atlas Valley, book cover" onerror="this.style.display='none';">
                 </div>
             </div>
             <div class="reveal">
-                <h2 class="section-title">Snow Way, Santa!</h2>
+                <h2 class="section-title">The Ladder</h2>
+                <p class="hero-subtitle">Some doors are built to be opened. This one is bolted to a wall</p>
                 <p class="series-book-author">by Atlas Valley</p>
-                <p class="series-book-genre">Christmas Picture Book &middot; Ages 3 to 6</p>
-                <p style="font-size:1.05rem; line-height:1.9; color:var(--text); margin:1.25rem 0 0.9rem;">It&rsquo;s Christmas Eve, and Santa is running late. One gift is left, and Piper, a very small penguin in a very red scarf, has a very big idea: she will help.</p>
-                <p style="font-size:0.95rem; line-height:1.8; color:var(--parchment-dim); font-style:italic; margin-bottom:1.5rem;">A cozy read-aloud with light rhyme and a refrain little ones will shout along with.</p>
-                <div class="available-now" style="margin-bottom:1.5rem;"><div class="pulse-dot"></div><span>Available Now in Paperback</span></div>
-                <a href="https://link.amazon/B0e9IavOF" target="_blank" rel="noopener" class="btn-primary">Order Now on Amazon</a>
+                <p class="series-book-genre">Literary Science Fiction</p>
+                <p style="font-size:1.05rem; line-height:1.9; color:var(--text); margin:1.25rem 0 1.5rem; max-width:520px;">An iron ladder appears on a backyard retaining wall and leads nowhere. Eight-year-old Velara climbs it anyway, and her fathers follow her into a world of crystal towers, singing cliffs, and two moons.</p>
+                <div class="available-now" style="margin-bottom: 1.75rem;"><div class="pulse-dot"></div><span id="ladderHeroLine">Releases Friday, November 13</span></div>
+                <div style="display:flex; gap:1rem; flex-wrap:wrap; align-items:center;">
+                    <a href="the-ladder/" class="btn-primary">Explore The Ladder</a>
+                    <a href="https://link.amazon/B0dfBrgHz" target="_blank" rel="noopener" class="btn-secondary"><span class="ebook-label">Pre-order the eBook</span></a>
+                </div>
             </div>
         </div>
     </div>
@@ -1577,6 +1652,24 @@ function closeMobileNav() {
 }
 </script>
 
+<script>
+(function(){
+  var c=document.getElementById('snow'); if(!c) return;
+  var hero=document.getElementById('xmas-scene'), ctx=c.getContext('2d'), flakes=[], W=0,H=0, run=true;
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function size(){ var r=hero.getBoundingClientRect(), d=Math.min(window.devicePixelRatio||1,2); W=r.width; H=r.height; c.width=W*d; c.height=H*d; ctx.setTransform(d,0,0,d,0,0);
+    var n=Math.round(Math.min(220,Math.max(60,W*H/9500))); while(flakes.length<n) flakes.push(mk(true)); flakes.length=n; }
+  function mk(init){ return {x:Math.random()*W, y:init?Math.random()*H:-8, r:0.8+Math.random()*2.6, s:0.35+Math.random()*1.0, d:Math.random()*Math.PI*2, w:0.4+Math.random()*0.9}; }
+  function draw(){ ctx.clearRect(0,0,W,H); ctx.fillStyle='#fff';
+    for(var i=0;i<flakes.length;i++){ var f=flakes[i]; ctx.globalAlpha=0.35+f.r/4.2; ctx.beginPath(); ctx.arc(f.x,f.y,f.r,0,6.283); ctx.fill();
+      if(!reduce){ f.y+=f.s; f.d+=0.012; f.x+=Math.sin(f.d)*f.w*0.5; if(f.y>H+6||f.x<-10||f.x>W+10){ var n=mk(false); n.x=Math.random()*W; flakes[i]=n; } } } }
+  function loop(){ if(run) draw(); if(!reduce) requestAnimationFrame(loop); }
+  size(); draw(); if(!reduce) requestAnimationFrame(loop);
+  window.addEventListener('resize',size);
+  if('ResizeObserver' in window) new ResizeObserver(size).observe(hero);
+  if('IntersectionObserver' in window) new IntersectionObserver(function(e){ run=e[0].isIntersecting; }).observe(hero);
+})();
+</script>
 <script>
 (function(){
   if (new Date() >= new Date("2026-11-13T00:00:00-05:00")) {
