@@ -322,6 +322,9 @@
             transition: all 0.3s;
         }
         .btn-secondary:hover { background: var(--gold); color: var(--bg-deep); }
+        .xmas-btnrow { display:flex; flex-wrap:wrap; gap:0.7rem; align-items:center; justify-content:center; }
+        @media (max-width:600px) { #launch-ribbon .rb-payhip { display:none; } }
+        .xmas-btnrow .btn-secondary { margin-top:0; }
 
         /* Cover image */
         .hero-cover {
@@ -1014,6 +1017,7 @@
 <div id="launch-ribbon" style="position:fixed; top:0; left:0; right:0; height:40px; z-index:110; display:flex; align-items:center; justify-content:center; gap:0.75rem; flex-wrap:wrap; background:var(--gold); color:var(--bg-deep); font-family:'Cinzel',serif; font-size:0.68rem; letter-spacing:0.08em; padding:0 1rem; text-align:center;">
     <span>New for Christmas: Silver Bands is out now</span>
     <a href="https://link.amazon/B0164EmlS" target="_blank" rel="noopener" style="color:var(--bg-deep); text-decoration:underline; font-weight:700;">Get it on Amazon &rarr;</a>
+    <a class="rb-payhip" href="https://payhip.com/b/pwfdu" target="_blank" rel="noopener" style="color:var(--bg-deep); text-decoration:underline; font-weight:700;">Printable PDF on Payhip &rarr;</a>
 </div>
 
 <!-- ==============================
@@ -1092,7 +1096,10 @@
                     <p class="series-book-genre">A Christmas Coloring Book &middot; 41 Scenes</p>
                     <p class="xmas-blurb">Santa delivers to the most unexpected places on Earth, from a fire lookout tower to a space station, and a ribbon of silver light follows him to every door.</p>
                     <div class="available-now"><div class="pulse-dot"></div><span>Available Now in Paperback</span></div>
-                    <a href="https://link.amazon/B0164EmlS" target="_blank" rel="noopener" class="btn-primary">Order Now on Amazon</a>
+                    <div class="xmas-btnrow">
+                        <a href="https://link.amazon/B0164EmlS" target="_blank" rel="noopener" class="btn-primary">Order Now on Amazon</a>
+                        <a href="https://payhip.com/b/pwfdu" target="_blank" rel="noopener" class="btn-secondary">Printable PDF on Payhip</a>
+                    </div>
                 </div>
             </article>
 
